@@ -1,0 +1,17 @@
+{
+  "name": "agy-docs-forge",
+  "displayName": "AGY Docs Forge",
+  "description": "High-clarity technical documentation for Antigravity: READMEs, Architecture Decision Records (ADRs), and Mermaid diagrams.",
+  "version": "1.0.0",
+  "author": {
+    "name": "heavyless",
+    "url": "https://github.com/heavyless"
+  },
+  "repository": "https://github.com/heavyless/agy-docs-forge-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Write a crisp, developer-first README with quickstart and architecture diagram",
+    "Draft an Architecture Decision Record (ADR) comparing our two storage options",
+    "Generate a Mermaid sequence diagram of the authentication flow in this repo"
+  ]
+}
